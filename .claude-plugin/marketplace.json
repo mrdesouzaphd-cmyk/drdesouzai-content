@@ -1,0 +1,47 @@
+{
+  "name": "drdesouzai-content",
+  "description": "DR. DE.SOUZ.AI Content Creation — marketing copywriting skill marketplace by Dr. de Souza. Bilingual PT/EN, educator-audience focused (MS + HS + Higher Ed, USA + Brazil).",
+  "owner": {
+    "name": "Dr. de Souza",
+    "email": "mrdesouzaphd@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "drdesouzai-content",
+      "source": "./",
+      "displayName": "DR. DE.SOUZ.AI Content Creation",
+      "description": "Marketing copywriting skill tuned for DR. DE.SOUZ.AI's audience: middle school, high school, and higher-education teachers in the USA and Brazil. Bilingual PT/EN. For Substack (IA Multidisciplinar), LinkedIn (PT + EN), YouTube descriptions, plugin launch posts, Founding Member offers, book promotion, and methodology explanations. Anchored in Orys Learning Architecture™ context.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dr. de Souza",
+        "email": "mrdesouzaphd@gmail.com"
+      },
+      "homepage": "https://drdesouza.ai",
+      "repository": "https://github.com/mrdesouzaphd-cmyk/drdesouzai-content",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "content-creation",
+        "marketing-copy",
+        "education-marketing",
+        "edtech",
+        "substack",
+        "linkedin",
+        "newsletter",
+        "blog",
+        "landing-page",
+        "headlines",
+        "cta",
+        "bilingual",
+        "portuguese",
+        "english",
+        "drdesouzai",
+        "orys",
+        "academic-marketing",
+        "higher-education",
+        "k12",
+        "founding-member"
+      ]
+    }
+  ]
+}
