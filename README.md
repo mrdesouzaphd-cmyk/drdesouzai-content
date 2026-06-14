@@ -76,7 +76,7 @@ Codifica as regras de copywriting de marketing específicas da marca **DR. DE.SO
 - Referencie a metodologia **Orys Learning Architecture™** e os **10 Padrões Orys™** quando natural
 - Cite **autores de domínio público** (Bloom, Ausubel, Goleman, Dweck, Knowles, etc.)
 - Evite **linguagem genérica de marketing teacher-AI** ("revolucionar", "transformar a aprendizagem")
-- Contenha **zero referências a quaisquer nomes de frameworks anteriores** da história de pesquisa da Dra. de Souza
+- Contenha **zero referências a quaisquer nomes de frameworks anteriores** da história de pesquisa do Dr. de Souza
 - Use **recursos naturais renováveis** como tópico de demonstração canônico para público externo
 - Promova a oferta **Founding Member** (R$ 299 vitalício, primeiros 50) consistentemente
 
